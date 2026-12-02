@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+.next/
+out/
+.vercel/
+.wrangler/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.env.local
+.env.*.local
+
+# Runtime artifacts
+*.log
+*.pid
+*.seed
+.DS_Store
+Thumbs.db
+
+# Local databases and generated data
+/backend/data/
+/database/data/
+/tmp/
