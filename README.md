@@ -507,6 +507,6 @@ Próximas evoluções naturais incluem:
 - [Security policy](SECURITY.md) — private vulnerability reporting and data-handling rules.
 - [Engineering instructions](AGENTS.md) — reliability, cost and implementation constraints.
 
-**Local environment warning:** the root `docker-compose.yml` contains static development credentials and declares a PostgreSQL service. Treat that compose file as local-only; do not expose it or reuse its credentials in production. The README's Firebird adapter description and the root Compose PostgreSQL service represent different configuration paths and must be reconciled before presenting Compose as the canonical end-to-end setup.
+**Local environment warning:** the root `docker-compose.yml` contains static development credentials and declares a PostgreSQL service. The tracked `env.example` also contains placeholder values such as `changeme` and a default Firebird password. Treat both as local examples only; replace every value before use and never expose these configurations or reuse their credentials in production. The README's Firebird adapter description and the root Compose PostgreSQL service represent different configuration paths and must be reconciled before presenting Compose as the canonical end-to-end setup.
 
 **License status:** no root license file was found during this audit. Public visibility does not grant general reuse or redistribution rights.
