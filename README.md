@@ -500,3 +500,13 @@ Próximas evoluções naturais incluem:
 - Controlled Portuguese-language query resolver backed by the server metric catalog.
 - `POST /analytics/nl-query` maps business language to validated metrics and periods.
 - No arbitrary SQL generation; unsupported metrics are rejected.
+
+## Contribution, security and environment notes
+
+- [Contributing guide](CONTRIBUTING.md) — subsystem boundaries, tests and contribution expectations.
+- [Security policy](SECURITY.md) — private vulnerability reporting and data-handling rules.
+- [Engineering instructions](AGENTS.md) — reliability, cost and implementation constraints.
+
+**Local environment warning:** the root `docker-compose.yml` contains static development credentials and declares a PostgreSQL service. Treat that compose file as local-only; do not expose it or reuse its credentials in production. The README's Firebird adapter description and the root Compose PostgreSQL service represent different configuration paths and must be reconciled before presenting Compose as the canonical end-to-end setup.
+
+**License status:** no root license file was found during this audit. Public visibility does not grant general reuse or redistribution rights.
